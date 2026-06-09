@@ -156,8 +156,7 @@ const Hero = () => {
 
             {/* Subheadline */}
             <p className="subheadline text-base md:text-lg text-white/75 max-w-lg mx-auto lg:mx-0 mb-8 leading-relaxed">
-              AL Shura provides spiritual guidance, community consultation, and educational resources 
-              rooted in authentic Islamic tradition. Serving South Africa since 1968.
+              Founded in 1968, AL Shura offers spiritual counseling, Quranic education, halal certification, and Islamic arbitration — serving as a trusted pillar of the South African Muslim community for over five decades.
             </p>
 
             {/* CTAs */}
