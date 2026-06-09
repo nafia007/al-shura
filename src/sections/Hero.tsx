@@ -138,42 +138,47 @@ const Hero = () => {
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left - Text */}
           <div className="text-center lg:text-left">
-            {/* Arabic */}
-            <div className="arabic-accent mb-4">
-              <span className="font-arabic text-2xl md:text-3xl text-[#c9a227]">الشورى</span>
-            </div>
+            <div className="relative inline-block text-left">
+              <div className="absolute -inset-4 bg-white/10 backdrop-blur-2xl rounded-3xl border border-white/20 shadow-2xl" />
+              <div className="relative p-6 md:p-8">
+                {/* Arabic */}
+                <div className="arabic-accent mb-4">
+                  <span className="font-arabic text-2xl md:text-3xl text-[#c9a227] drop-shadow-lg">الشورى</span>
+                </div>
 
-            {/* Headline - Fixed sizing to prevent overflow */}
-            <div className="headline-container mb-6">
-              <h1 className="font-playfair text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-[1.15]">
-                <span className="headline-line block">Guiding Communities</span>
-                <span className="headline-line block mt-1">
-                  Through <span className="text-[#c9a227]">Islamic</span>
-                </span>
-                <span className="headline-line block text-[#c9a227] mt-1">Principles</span>
-              </h1>
-            </div>
+                {/* Headline - Fixed sizing to prevent overflow */}
+                <div className="headline-container mb-6">
+                  <h1 className="font-playfair text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-[1.15] drop-shadow-lg">
+                    <span className="headline-line block">Guiding Communities</span>
+                    <span className="headline-line block mt-1">
+                      Through <span className="text-[#c9a227]">Islamic</span>
+                    </span>
+                    <span className="headline-line block text-[#c9a227] mt-1">Principles</span>
+                  </h1>
+                </div>
 
-            {/* Subheadline */}
-            <p className="subheadline text-base md:text-lg text-white/75 max-w-lg mx-auto lg:mx-0 mb-8 leading-relaxed">
-              Founded in 1968, AL Shura offers spiritual counseling, Quranic education, halal certification, and Islamic arbitration — serving as a trusted pillar of the South African Muslim community for over five decades.
-            </p>
+                {/* Subheadline */}
+                <p className="subheadline text-base md:text-lg text-white/90 max-w-lg mx-auto lg:mx-0 mb-8 leading-relaxed font-medium drop-shadow-md">
+                  Founded in 1968, AL Shura offers spiritual counseling, Quranic education, halal certification, and Islamic arbitration — serving as a trusted pillar of the South African Muslim community for over five decades.
+                </p>
 
-            {/* CTAs */}
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-              <button 
-                onClick={() => scrollToSection('#services')}
-                className="hero-cta btn-gold flex items-center justify-center gap-2 group text-sm md:text-base"
-              >
-                Explore Our Services
-                <ArrowRight className="w-4 h-4 md:w-5 md:h-5 transition-transform duration-300 group-hover:translate-x-2" />
-              </button>
-              <button 
-                onClick={() => scrollToSection('#about')}
-                className="hero-cta px-5 py-3 md:px-6 md:py-3 border-2 border-white/30 text-white rounded-lg font-medium text-sm md:text-base transition-all duration-300 hover:bg-white/10 hover:border-white/50"
-              >
-                Learn About Us
-              </button>
+                {/* CTAs */}
+                <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                  <button 
+                    onClick={() => scrollToSection('#services')}
+                    className="hero-cta btn-gold gold-shimmer flex items-center justify-center gap-2 group text-sm md:text-base"
+                  >
+                    Explore Our Services
+                    <ArrowRight className="w-4 h-4 md:w-5 md:h-5 transition-transform duration-300 group-hover:translate-x-2" />
+                  </button>
+                  <button 
+                    onClick={() => scrollToSection('#about')}
+                    className="hero-cta px-5 py-3 md:px-6 md:py-3 border-2 border-white/40 bg-white/10 backdrop-blur-sm text-white rounded-lg font-medium text-sm md:text-base transition-all duration-300 hover:bg-white/20 hover:border-white/60"
+                  >
+                    Learn About Us
+                  </button>
+                </div>
+              </div>
             </div>
           </div>
 
