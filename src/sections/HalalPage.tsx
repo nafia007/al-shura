@@ -65,23 +65,23 @@ const HalalPage = () => {
     <section 
       id="halal" 
       ref={sectionRef}
-      className="py-20 md:py-28 relative overflow-hidden bg-white"
+      className="py-20 md:py-28 relative overflow-hidden bg-gradient-to-br from-[#f8f9fa] to-[#e8f5f0]"
     >
-      <div className="absolute inset-0 geometric-pattern opacity-40" />
+      <div className="absolute inset-0 geometric-pattern opacity-20" />
 
       <div className="container-shura relative z-10">
         <div className="halal-hero text-center max-w-3xl mx-auto mb-16 md:mb-20">
           <div className="flex items-center justify-center gap-3 mb-4">
             <div className="w-10 h-0.5 bg-[#c9a227]" />
-            <span className="text-xs md:text-sm font-medium text-[#006d42] uppercase tracking-wider">
+            <span className="text-xs md:text-sm font-bold text-[#006d42] uppercase tracking-wider drop-shadow-sm">
               Certification
             </span>
             <div className="w-10 h-0.5 bg-[#c9a227]" />
           </div>
-          <h2 className="font-playfair text-2xl sm:text-3xl md:text-4xl font-bold text-[#1a1a1a] leading-tight mb-4">
+          <h2 className="font-playfair text-2xl sm:text-3xl md:text-4xl font-bold text-[#1a1a1a] leading-tight mb-4 drop-shadow-sm">
             HALAAL Certification <span className="text-[#006d42]">Criteria</span>
           </h2>
-          <p className="text-sm md:text-base text-[#4a4a4a] leading-relaxed">
+          <p className="text-sm md:text-base text-[#1a1a1a] leading-relaxed font-medium drop-shadow-sm">
             Our Western Cape Halaal Certifying Body ensures that all certified products meet the highest standards of Islamic dietary requirements.
           </p>
         </div>
@@ -90,7 +90,7 @@ const HalalPage = () => {
           {criteria.map((item, index) => (
             <div
               key={index}
-              className="criteria-card group relative bg-white rounded-xl md:rounded-2xl p-6 md:p-8 shadow-md border border-[#e8f5f0] transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
+              className="criteria-card group relative bg-white/60 backdrop-blur-xl rounded-xl md:rounded-2xl p-6 md:p-8 shadow-lg border border-white/50 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
             >
               <div 
                 className="w-12 h-12 md:w-14 md:h-14 rounded-lg flex items-center justify-center mb-4 md:mb-5 transition-transform duration-300 group-hover:scale-110"
@@ -102,10 +102,10 @@ const HalalPage = () => {
                 />
               </div>
 
-              <h3 className="font-playfair text-lg md:text-xl font-bold text-[#1a1a1a] mb-2 group-hover:text-[#006d42] transition-colors duration-300">
+              <h3 className="font-playfair text-lg md:text-xl font-bold text-[#1a1a1a] mb-2 group-hover:text-[#006d42] transition-colors duration-300 drop-shadow-sm">
                 {item.title}
               </h3>
-              <p className="text-xs md:text-sm text-[#4a4a4a] leading-relaxed">
+              <p className="text-xs md:text-sm text-[#1a1a1a] leading-relaxed font-medium">
                 {item.description}
               </p>
 
@@ -114,17 +114,17 @@ const HalalPage = () => {
           ))}
         </div>
 
-        <div className="relative bg-gradient-to-br from-[#e8f5f0]/60 to-[#f4e4a6]/20 rounded-2xl md:rounded-3xl p-8 md:p-12 mb-12">
-          <h3 className="font-playfair text-xl md:text-2xl font-bold text-[#1a1a1a] mb-8 text-center">
+        <div className="relative bg-white/40 backdrop-blur-2xl rounded-2xl md:rounded-3xl p-8 md:p-12 mb-12 border border-white/60 shadow-xl">
+          <h3 className="font-playfair text-xl md:text-2xl font-bold text-[#1a1a1a] mb-8 text-center drop-shadow-sm">
             Certification <span className="text-[#006d42]">Process</span>
           </h3>
 
           <div className="process-grid grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {process.map((step) => (
               <div key={step.step} className="process-step relative">
-                <div className="text-5xl font-playfair font-bold text-[#c9a227]/20 mb-2">{step.step}</div>
-                <h4 className="font-playfair text-lg font-bold text-[#1a1a1a] mb-1">{step.title}</h4>
-                <p className="text-xs md:text-sm text-[#4a4a4a] leading-relaxed">{step.description}</p>
+                <div className="text-5xl font-playfair font-bold text-[#c9a227]/40 mb-2">{step.step}</div>
+                <h4 className="font-playfair text-lg font-bold text-[#1a1a1a] mb-1 drop-shadow-sm">{step.title}</h4>
+                <p className="text-xs md:text-sm text-[#1a1a1a] leading-relaxed font-medium">{step.description}</p>
               </div>
             ))}
           </div>

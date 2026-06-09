@@ -80,8 +80,8 @@ const Navbar = () => {
   return (
     <nav className={`navbar fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
       isScrolled 
-        ? 'bg-white/95 backdrop-blur-xl shadow-lg py-3' 
-        : 'bg-transparent py-5'
+        ? 'bg-white/90 backdrop-blur-xl shadow-lg py-3' 
+        : 'bg-white/10 backdrop-blur-md border-b border-white/10 py-5'
     }`}>
       <div className="container-shura">
         <div className="flex items-center justify-between">
@@ -112,8 +112,8 @@ const Navbar = () => {
                 key={link.name}
                 to={link.href}
                 onClick={(e) => handleNavClick(e, link)}
-                className={`nav-link relative text-sm font-medium transition-all duration-300 hover:-translate-y-0.5 ${
-                  isScrolled ? 'text-[#4a4a4a] hover:text-[#006d42]' : 'text-white/90 hover:text-white'
+                className={`nav-link relative text-sm font-semibold transition-all duration-300 hover:-translate-y-0.5 drop-shadow-sm ${
+                  isScrolled ? 'text-[#1a1a1a] hover:text-[#006d42]' : 'text-white hover:text-white'
                 }`}
               >
                 {link.name}
@@ -145,13 +145,13 @@ const Navbar = () => {
         <div className={`lg:hidden overflow-hidden transition-all duration-500 ${
           isMobileMenuOpen ? 'max-h-96 opacity-100 mt-4' : 'max-h-0 opacity-0'
         }`}>
-          <div className="bg-white rounded-2xl shadow-xl p-6 space-y-4">
+          <div className="bg-white/70 backdrop-blur-2xl rounded-2xl shadow-2xl p-6 space-y-4 border border-white/50">
             {navLinks.map((link) => (
               <Link
                 key={link.name}
                 to={link.href}
                 onClick={(e) => handleNavClick(e, link)}
-                className="block text-[#4a4a4a] hover:text-[#006d42] font-medium py-2 transition-colors duration-300"
+                className="block text-[#1a1a1a] hover:text-[#006d42] font-semibold py-2 transition-colors duration-300"
               >
                 {link.name}
               </Link>
